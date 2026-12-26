@@ -1,4 +1,4 @@
-<img src="assets/badge-v3.gif" alt="Access badge: El Mehdi El Garouaz, Software Engineer, Backend, DevOps, Cybersecurity, 1337 42 Network, access granted" width="300" align="right">
+<img src="assets/badge.webp" alt="Access badge: El Mehdi El Garouaz, Software Engineer, Backend, DevOps, Cybersecurity, 1337 42 Network, access granted" width="300" align="right">
 
 # El Mehdi El Garouaz
 
