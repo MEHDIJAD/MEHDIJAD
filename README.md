@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/avatar.png" alt="Pixel portrait of El Mehdi" width="140">
+<img src="assets/badge.gif" alt="Access badge: El Mehdi El Garouaz, Identity &amp; Security Engineer, RedditLens auth-svc, 6 attacks tried, 6 blocked, access granted" width="340">
 
 # El Mehdi El Garouaz
 
