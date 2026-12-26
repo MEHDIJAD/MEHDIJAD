@@ -11,7 +11,7 @@ I'm a software engineer focused on **backend, DevOps and security**. I started f
 
 On **RedditLens**, a five-person SaaS, I built the authentication service on my own: **40+ REST endpoints** for sign-up, login, 2FA, 42 and Google OAuth, organizations, roles and billing limits. Then I attacked it six ways on the running app, and every attack was blocked.
 
-- 🔐 I build **authentication and security** for web apps: hashing, 2FA, JWT, OAuth, roles, secrets
+- 🪪 I build **authentication and security** for web apps: hashing, 2FA, JWT, OAuth, roles, secrets
 - 🐳 I ship with **Docker** and watch it with **Prometheus + Grafana**
 - 🎯 Looking for an **internship or junior role** in backend, DevOps or security
 
