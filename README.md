@@ -1,4 +1,4 @@
-<img src="assets/badge-v2.gif" alt="Access badge: El Mehdi El Garouaz, Software Engineer, Backend, DevOps, Cybersecurity, 1337 42 Network, access granted" width="300" align="right">
+<img src="assets/badge-v3.gif" alt="Access badge: El Mehdi El Garouaz, Software Engineer, Backend, DevOps, Cybersecurity, 1337 42 Network, access granted" width="300" align="right">
 
 # El Mehdi El Garouaz
 
@@ -34,7 +34,6 @@ On **RedditLens**, a five-person SaaS, I built the authentication service on my 
 | :---: | :---: | :---: |
 | <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,prisma,postgres,redis" alt="TypeScript, Node.js, NestJS, Prisma, PostgreSQL, Redis"> | <img src="https://skillicons.dev/icons?i=docker,linux,nginx,githubactions,prometheus,grafana" alt="Docker, Linux, nginx, GitHub Actions, Prometheus, Grafana"> | <img src="https://skillicons.dev/icons?i=c,cpp,bash,git,vim" alt="C, C++, Bash, Git, Vim"> |
 
-**Learning from my team's stack:**<br>
 <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,python,fastapi,aws" alt="Next.js, React, Tailwind CSS, Python, FastAPI, AWS">
 
 **Security:** JWT · OAuth 2.0 · 2FA (TOTP) · argon2 · HashiCorp Vault · ModSecurity WAF
